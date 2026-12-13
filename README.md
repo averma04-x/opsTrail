@@ -145,3 +145,16 @@ The automated test suite currently contains 8 passing API tests covering inciden
 - Do not commit MongoDB credentials or passwords.
 - Use a separate MongoDB database for automated tests.
 - Configure your MongoDB Atlas network access before connecting.
+
+## CodeZero Usage
+
+CodeZero was used during project planning to clarify requirements and organize implementation.
+
+The tasks included:
+
+1. Defining the incident status workflow: Open → Investigating → Resolved.
+2. Confirming that internal comments were outside the project scope.
+3. Defining incident deletion as a hard-delete operation.
+4. Organizing the implementation sequence: CRUD operations, filters, then authentication.
+
+**Verification:** I checked the implemented API behavior and ran the automated Jest/Supertest suite. All 8 tests passed.
